@@ -53,7 +53,7 @@ const Header = () => {
           scrolled ? "bg-black/90 backdrop-blur-md" : "bg-transparent"
         }`}
       >
-        <div className="flex items-center justify-between px-6 py-4 md:px-8 md:py-6 lg:px-24">
+        <div className="flex items-center justify-between px-6 py-4 md:px-8 md:py-6 lg:px-12">
           <a href="/" aria-label="Home">
             <img
               src={Logo}
