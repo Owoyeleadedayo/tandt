@@ -6,6 +6,7 @@ import Preloader from "./components/Preloader";
 import Home from "./pages/Home";
 import ScrollToTop from "./components/ScrollToTop";
 import Projects from "./pages/Projects";
+import Contact from "./pages/Contact";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/projects" element={<Projects />} />
+            <Route path="/contact" element={<Contact />} />
           </Routes>
           <Footer />
         </main>

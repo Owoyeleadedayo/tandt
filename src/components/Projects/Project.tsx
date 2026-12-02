@@ -69,7 +69,6 @@ const Project = () => {
       ref={root}
       className="bg-[#F0F2F4] px-6 md:px-12 lg:px-16 py-10 md:py-20 flex flex-col gap-8 md:gap-12"
     >
-      {/* Header */}
       <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
         <div data-reveal="left" className="flex flex-col gap-3">
           <p className="text-xs uppercase tracking-widest text-[#40403E] font-['Josefin_Sans']">
