@@ -4,11 +4,13 @@ import Header from "./components/Header";
 import About from "./pages/About";
 // import Preloader from "./components/Preloader";
 import Home from "./pages/Home";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <>
       <BrowserRouter>
+      <ScrollToTop />
         {/* <Preloader /> */}
         <main className="bg-slate-100 ">
           <Header />
