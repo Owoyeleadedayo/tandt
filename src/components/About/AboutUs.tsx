@@ -10,7 +10,7 @@ const AboutUs = () => {
       ref={root}
       className="bg-[#F0F2F4]"
     >
-      <div className="relative flex min-h-[320px] items-end overflow-hidden md:min-h-[400px] lg:min-h-[500px]">
+      <div className="relative flex min-h-80 items-end overflow-hidden md:min-h-100 lg:min-h-125">
         <img
           src={BG}
           alt=""
