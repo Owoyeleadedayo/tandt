@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import Logo from "../assets/images/logo-rg.png";
+import Logo from "../assets/images/T&TS.png";
 import { NavLink } from "react-router-dom";
 
 const links = [
@@ -29,7 +29,6 @@ const Header = () => {
     { scope: navRef },
   );
 
-  // Background after scrolling
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 100);
     onScroll();
@@ -37,7 +36,6 @@ const Header = () => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Close on Escape, and when resizing up to desktop
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
@@ -62,7 +60,6 @@ const Header = () => {
             />
           </a>
 
-          {/* Desktop nav */}
           <nav className="hidden md:block" aria-label="Main">
             <ul className="flex items-center gap-8">
               {links.map((l) => (

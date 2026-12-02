@@ -40,7 +40,7 @@ const GetQuoteCTA = () => {
 
           <div className="mt-3 flex items-center gap-2">
             <button className="bg-[#016CCF] text-white px-5 py-2 rounded-3xl font-['Josefin_Sans'] cursor-pointer hover:bg-[#0158a8] transition-colors">
-              Get a free quote
+              Contact Us
             </button>
             <button
               aria-label="Get a free quote"
