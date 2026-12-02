@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+// import { useState } from "react";
+// import { ArrowUpRight } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import BG from "../assets/images/cta-bg.jpeg";
 
@@ -18,15 +18,15 @@ const labelClass = "text-xs text-[#40403E]/70 font-['Josefin_Sans']";
 
 const ContactHero = () => {
   const root = useReveal();
-  const [sent, setSent] = useState(false);
+  // const [sent, setSent] = useState(false);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const data = Object.fromEntries(new FormData(e.currentTarget));
-    console.log(data); // TODO: send to your backend / email service
-    setSent(true);
-    e.currentTarget.reset();
-  };
+  // const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  //   e.preventDefault();
+  //   const data = Object.fromEntries(new FormData(e.currentTarget));
+  //   console.log(data); // TODO: send to your backend / email service
+  //   setSent(true);
+  //   e.currentTarget.reset();
+  // };
 
   return (
     <section
@@ -76,7 +76,7 @@ const ContactHero = () => {
 
         <form
           data-reveal="right"
-          onSubmit={onSubmit}
+          // onSubmit={onSubmit}
           className="flex flex-col gap-8 rounded-3xl bg-white p-6 md:p-10 lg:order-2"
         >
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
@@ -148,7 +148,7 @@ const ContactHero = () => {
             />
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          {/* <div className="flex flex-wrap items-center gap-3">
             <button
               type="submit"
               className="cursor-pointer rounded-3xl bg-[#016CCF] px-6 py-2.5 text-white transition-colors hover:bg-[#0158a8] font-['Josefin_Sans']"
@@ -166,7 +166,7 @@ const ContactHero = () => {
                 Thanks! We'll be in touch soon.
               </p>
             )}
-          </div>
+          </div> */}
         </form>
       </div>
     </section>
