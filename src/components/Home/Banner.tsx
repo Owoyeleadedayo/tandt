@@ -24,7 +24,7 @@ const Banner = () => {
 
       <div
         data-reveal="left"
-        className="relative w-full h-full z-10 py-30 px-6 md:px-12 lg:px-24 flex flex-col items-start gap-10 md:gap-30 lg:gap-50 mt-16"
+        className="relative w-full h-full z-10 py-30 px-6 md:px-12 lg:px-12 flex flex-col items-start gap-10 md:gap-30 lg:gap-50 mt-16"
       >
         <h1 className=" text-white font-['Josefin_Sans'] text-2xl md:text-2xl lg:text-5xl font-bold leading-tight max-w-3xl capitalize">
           We are committed to satisfying our client with a touch of excellence
