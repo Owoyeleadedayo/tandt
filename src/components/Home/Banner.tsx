@@ -1,16 +1,24 @@
+import { useEffect, useRef } from "react";
 import { useReveal } from "@/hooks/useReveal";
-import BG from "../../assets/images/bayo.mp4"
-
-
+import BG from "../../assets/images/bayo.mp4";
 
 const Banner = () => {
-    const root = useReveal();
+  const root = useReveal();
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.playbackRate = 0.4;
+    }
+  }, []);
+
   return (
     <section
       ref={root}
       className="relative flex w-full h-150 md:h-screen items-start justify-start overflow-hidden"
     >
       <video
+        ref={videoRef}
         autoPlay
         muted
         loop
@@ -20,13 +28,14 @@ const Banner = () => {
       >
         <source src={BG} type="video/mp4" />
       </video>
+
       <div className="absolute inset-0 bg-black/85" />
 
       <div
         data-reveal="left"
         className="relative w-full h-full z-10 py-30 px-6 md:px-12 lg:px-12 flex flex-col items-start gap-10 md:gap-30 lg:gap-50 mt-16"
       >
-        <h1 className=" text-white font-['Josefin_Sans'] text-2xl md:text-2xl lg:text-5xl font-bold leading-tight max-w-3xl capitalize">
+        <h1 className="text-white font-['Josefin_Sans'] text-2xl md:text-2xl lg:text-5xl font-bold leading-tight max-w-3xl capitalize">
           We are committed to satisfying our client with a touch of excellence
           leaving a landmark with our services.
         </h1>
